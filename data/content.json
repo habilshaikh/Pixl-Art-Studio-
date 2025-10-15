@@ -1,0 +1,73 @@
+{
+  "hero": {
+    "title": "TIMELESS MOMENTS",
+    "subtitle": "Capturing Your Love Story Forever"
+  },
+  "about": {
+    "title": "About Us",
+    "content": "We are passionate storytellers who believe every wedding has a unique tale to tell."
+  },
+  "services": [
+    {
+      "id": 1,
+      "title": "Wedding Day",
+      "desc": "Full coverage of your special day."
+    },
+    {
+      "id": 2,
+      "title": "Pre-Wedding",
+      "desc": "Romantic pre-wedding shoots."
+    },
+    {
+      "id": 3,
+      "title": "Cinematic Films",
+      "desc": "Professional videography."
+    }
+  ],
+  "portfolio": {
+    "title": "Our Work",
+    "items": [
+      {
+        "id": 1760526759031,
+        "image": "/uploads/CinematicFilms.jpeg",
+        "caption": "New image",
+        "category": "Wedding Day"
+      },
+      {
+        "id": 1760526828767,
+        "image": "/uploads/Family Portraits.jpeg",
+        "caption": "New image",
+        "category": "Family Portraits"
+      },
+      {
+        "id": 1760526842951,
+        "image": "/uploads/Cinematic Films.jpeg",
+        "caption": "New image",
+        "category": "Cinematic Films"
+      },
+      {
+        "id": 1760526846447,
+        "image": "/uploads/Princess S_.gif",
+        "caption": "New image",
+        "category": "Albums"
+      },
+      {
+        "id": 1760526883839,
+        "image": "/uploads/Drone Coverage.jpeg",
+        "caption": "New image",
+        "category": "Drone Coverage"
+      },
+      {
+        "id": 1760527533104,
+        "image": "/uploads/download.jpeg",
+        "caption": "New image",
+        "category": "Pre-Wedding"
+      }
+    ]
+  },
+  "contact": {
+    "email": "info@weddingmoments.com",
+    "phone": "+91 00000 00000",
+    "address": "Ahmedabad, Gujarat"
+  }
+}
